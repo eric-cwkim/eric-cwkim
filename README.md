@@ -15,7 +15,7 @@ I use SQL, Python, Tableau, and Power BI to build dashboards and analysis that s
 | A/B test framework | Designed sample sizing, guardrail metrics, and stopping rules | Python, SciPy, statsmodels |
 | SaaS cohort retention | Built cohort models for 30-, 60-, and 90-day retention | SQL, Tableau |
 | [NYC crash hotspots](https://github.com/eric-cwkim/nyc-rainy-day-crash-hotspot-analysis) | Compared crash locations on rainy and clear days across 196K records | Python, pandas, Folium |
-| [Dota 2 player movement](https://github.com/gemg-rgb/siads699-dota-movement) | Built the preprocessing and movement features for a three-person capstone covering 533 matches | Python, XGBoost, SHAP |
+| [Dota 2 player movement](https://github.com/gemg-rgb/siads699-dota-movement) | Built the replay collection and parsing pipeline for a three-person capstone covering 533 matches | Python, OpenDota API, Google Cloud Storage |
 
 ## Tools
 

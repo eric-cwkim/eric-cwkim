@@ -1,14 +1,25 @@
 # Changwoo "Eric" Kim
 
-**Technical Program Manager | Robotics, manufacturing AI, and mobility**
+**Data & Business Operations Analyst**
 
-I take new technology from scouting through pilots to launch, with 14+ years at Hyundai, LG, and Samsung. Recent work includes robotics validation at 3 sites in 2 countries and a wheelchair-accessible service that gave 1,617 rides in 5 months.
+I use SQL, Python, and BI tools to answer operations and product questions. At Hyundai in Mountain View, I used Jira data and Power BI to find approval bottlenecks and cut approval time from 10 weeks to four. I completed an M.S. in Applied Data Science at the University of Michigan in 2026.
 
-**[See my program case studies →](https://changwoo-pm.github.io/)**
+[LinkedIn](https://www.linkedin.com/in/eric-cwkim) · [Email](mailto:changwoo.eric.kim@gmail.com)
 
-This GitHub holds my hands-on work: data analysis and small tools I build to solve everyday problems.
+## Selected projects
 
-[LinkedIn](https://www.linkedin.com/in/changwookim) · [Email](mailto:changwookim1217@gmail.com)
+| Project | What I did | Tools |
+|---|---|---|
+| NYC taxi demand | Analyzed 38.3M trips by hour, day, and zone | SQL, DuckDB, Tableau |
+| Analytics pipeline | Built 12 staging and mart models for reusable analysis | SQL, dbt, PostgreSQL |
+| A/B test framework | Designed sample sizing, guardrail metrics, and stopping rules | Python, SciPy, statsmodels |
+| SaaS cohort retention | Built cohort models for 30-, 60-, and 90-day retention | SQL, Tableau |
+| [NYC crash hotspots](https://github.com/eric-cwkim/nyc-rainy-day-crash-hotspot-analysis) | Compared crash locations on rainy and clear days across 196K records | Python, pandas, Folium |
+| [Dota 2 player movement](https://github.com/gemg-rgb/siads699-dota-movement) | Built the preprocessing and movement features for a three-person capstone covering 533 matches | Python, XGBoost, SHAP |
+
+## Tools
+
+SQL (PostgreSQL, DuckDB) · Python (pandas, statsmodels) · dbt · Tableau · Power BI · Git
 
 <p>
   <a href="https://academy.claude.com/verify/7053e714fcd99bbe3a0985435a3620f8"><img src="assets/claude-academy-ai-capabilities.svg" width="96" alt="Claude Academy badge: AI capabilities and limitations" title="AI capabilities and limitations"></a>

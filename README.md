@@ -1,8 +1,8 @@
 # Changwoo "Eric" Kim
 
-**Data & Business Operations Analyst**
+**Data Analyst | Dashboards and decision support**
 
-I use SQL, Python, and BI tools to answer operations and product questions. At Hyundai in Mountain View, I used Jira data and Power BI to find approval bottlenecks and cut approval time from 10 weeks to four. I completed an M.S. in Applied Data Science at the University of Michigan in 2026.
+I use SQL, Python, Tableau, and Power BI to build dashboards and analysis that support business decisions. At Hyundai in Mountain View, I cleaned sensor data and checked model predictions in Python for a 12-week factory AI pilot that reached 96.34% accuracy. I completed an M.S. in Applied Data Science at the University of Michigan, Ann Arbor in 2026.
 
 [LinkedIn](https://www.linkedin.com/in/eric-cwkim) · [Email](mailto:changwoo.eric.kim@gmail.com)
 

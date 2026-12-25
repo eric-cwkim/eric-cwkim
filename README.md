@@ -19,7 +19,12 @@ I use SQL, Python, Tableau, and Power BI to build dashboards and analysis that s
 
 ## Tools
 
-SQL (PostgreSQL, DuckDB) · Python (pandas, statsmodels) · dbt · Tableau · Power BI · Git
+- **Data:** SQL (PostgreSQL, DuckDB) · Python (pandas, NumPy) · dbt · Git
+- **Dashboards and charts:** Tableau · Power BI · Matplotlib · Seaborn · Folium
+- **Statistics:** A/B test design · power analysis · cohort analysis (SciPy, statsmodels)
+- **Machine learning:** scikit-learn · XGBoost · clustering · text embeddings (SentenceTransformers)
+- **LLM tools:** Claude Code for analysis and reporting workflows
+- **AI coursework:** deep learning · Transformers · LLM APIs · AI agents (tool use, MCP)
 
 <p>
   <a href="https://academy.claude.com/verify/7053e714fcd99bbe3a0985435a3620f8"><img src="assets/claude-academy-ai-capabilities.svg" width="96" alt="Claude Academy badge: AI capabilities and limitations" title="AI capabilities and limitations"></a>
